@@ -1,14 +1,14 @@
-# Calculator CLI
+# Convertor Valutar CLI
 
 ## Descriere
-**Calculator CLI** este o aplicație simplă în Python care rulează în terminal și efectuează operații matematice de bază (adunare, scădere, înmulțire, împărțire) între două numere introduse de utilizator.
+**Convertor Valutar CLI** este o aplicație simplă în Python care rulează în terminal și transformă o sumă introdusă în Lei (RON) în Euro (EUR) și Dolari (USD), pe baza unui curs valutar prestabilit.
 
 ## Ce mai poate fi îmbunătățit
-* Adăugarea operațiilor avansate (ridicare la putere, radical).
-* Salvarea unui istoric al calculelor efectuate.
-* Crearea unei interfețe grafice cu butoane.
+* Preluarea automată a cursului valutar real de pe internet (folosind un API).
+* Adăugarea mai multor valute (Lire Sterline, Franci Elvețieni).
+* Crearea unei interfețe grafice prietenoase.
 
 ## Task-uri
-- [ ] **Task 1:** Citirea celor două numere de la tastatură.
-- [ ] **Task 2:** Implementarea operațiilor de adunare și scădere.
-- [ ] **Task 3:** Implementarea operațiilor de înmulțire și împărțire.
+- [x] **Task 1:** Citirea sumei în RON de la tastatură.
+- [x] **Task 2:** Implementarea conversiei din RON în EUR.
+- [x] **Task 3:** Implementarea conversiei din RON în USD și afișarea rezultatelor.
